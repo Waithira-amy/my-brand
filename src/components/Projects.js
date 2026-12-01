@@ -36,7 +36,7 @@ export const Projects = () => {
       imgUrl: projImg2,
     },
     {
-      title: "Social medeia management",
+      title: "Social media management",
       description: "Design & Development",
       imgUrl: projImg3,
     },
@@ -92,7 +92,7 @@ export const Projects = () => {
           </Col>
         </Row>
       </Container>
-      <img className="background-image-right" src={colorSharp2}></img>
+      <img className="background-image-right" src={colorSharp2} alt="" />
     </section>
   )
 }
