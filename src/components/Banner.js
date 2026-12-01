@@ -11,7 +11,7 @@ export const Banner = () => {
   const [text, setText] = useState('');
   const [delta, setDelta] = useState(300 - Math.random() * 100);
   const [index, setIndex] = useState(1);
-  const toRotate = [ "Web Developer", "Social media manager", "Logo Designer" ];
+  const toRotate = [ "Full Stack Developer" ];
   const period = 2000;
 
   useEffect(() => {
@@ -50,15 +50,26 @@ export const Banner = () => {
   return (
     <section className="banner" id="home">
       <Container>
-        <Row className="aligh-items-center">
+        <Row className="align-items-center">
           <Col xs={12} md={6} xl={7}>
             <TrackVisibility>
               {({ isVisible }) =>
               <div className={isVisible ? "animate__animated animate__fadeIn" : ""}>
-                <span className="tagline">Welcome to my Website</span>
-                <h1>{`Hi! I'm Amy Waithira`} <span className="txt-rotate" dataPeriod="1000" data-rotate='[ "Web Developer", "Social media manager", "Logo Designer" ]'><span className="wrap">{text}</span></span></h1>
-                  <p>Elevate your brand with a unique blend of technical and creative expertise. I offer Web Development, Social Media Management, and Logo Design services tailored to your needs. I believe that premium quality shouldn't come with a premium price tag—I provide top-tier digital solutions at rates that work for you.</p>
-                  <button onClick={() => console.log('connect')}>Let’s Connect <ArrowRightCircle size={25} /></button>
+                <span className="tagline">Welcome to my portfolio</span>
+                <h1>
+                  {`Hi! I'm Amy Waithira`}
+                  <br />
+                  <span
+                    className="txt-rotate"
+                    style={{ display: "inline-block", minHeight: "1.15em", marginTop: "8px" }}
+                    dataPeriod="1000"
+                    data-rotate='[ "Full Stack Developer" ]'
+                  >
+                    <span className="wrap">{text}</span>
+                  </span>
+                </h1>
+                <p>..</p>
+                <button onClick={() => console.log('connect')}>Let’s Connect <ArrowRightCircle size={25} /></button>
               </div>}
             </TrackVisibility>
           </Col>
@@ -66,7 +77,7 @@ export const Banner = () => {
             <TrackVisibility>
               {({ isVisible }) =>
                 <div className={isVisible ? "animate__animated animate__zoomIn" : ""}>
-                  <img src={headerImg} alt="Header Img"/>
+                  <img src={headerImg} alt="Amy Waithira" />
                 </div>}
             </TrackVisibility>
           </Col>

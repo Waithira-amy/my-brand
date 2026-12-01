@@ -32,24 +32,21 @@ export const Skills = () => {
                 <div className="col-12">
                     <div className="skill-bx wow zoomIn">
                         <h2>Skills</h2>
-                        <p>I offer Web Development, Social Media Management, and Logo Design services designed for growth.<br></br> Get top-tier, creative results without the premium price tag.</p>
+                        <p>.</p>
                         <Carousel responsive={responsive} infinite={true} className="owl-carousel owl-theme skill-slider">
                             <div className="item">
                                 <img src={meter1} alt="Web Development skill meter" />
-                                <h5>Web Development</h5>
+                                <h5>Frontend Development</h5>
                             </div>
                             <div className="item">
                                 <img src={meter2} alt="Logo Design skill meter" />
-                                <h5>Logo Design</h5>
+                                <h5>Web3 Development</h5>
                             </div>
                             <div className="item">
                                 <img src={meter3} alt="Social Media Management skill meter" />
-                                <h5>Social Media Management</h5>
+                                <h5>Backend Development</h5>
                             </div>
-                            <div className="item">
-                                <img src={meter1} alt="Web Development skill meter" />
-                                <h5>Web Development</h5>
-                            </div>
+                           
                         </Carousel>
                     </div>
                 </div>

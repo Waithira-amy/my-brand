@@ -1,8 +1,10 @@
 import { Container, Row, Col, Tab, Nav } from "react-bootstrap";
 import { ProjectCard } from "./ProjectCard";
-import projImg1 from "../assets/img/website.png";
-import projImg2 from "../assets/img/GRANDEURE ARETE EVENTS LOGO.jpeg";
-import projImg3 from "../assets/img/SocialMedia.jpg";
+import juronImg from "../assets/img/juron.png";
+import ventureImg from "../assets/img/venture.png";
+import jebriImg from "../assets/img/jebri.png";
+import buvaImg from "../assets/img/buva.png";
+import davidImg from "../assets/img/david.png";
 import colorSharp2 from "../assets/img/color-sharp2.png";
 import 'animate.css';
 import TrackVisibility from 'react-on-screen';
@@ -11,34 +13,34 @@ export const Projects = () => {
 
   const projects = [
     {
-      title: "Business website",
-      description: "Design & Development",
-      imgUrl: projImg1,
+      title: "Juron Models Academy",
+      description: "Full-Stack Web Platform & M-Pesa Voting",
+      imgUrl: juronImg,
+      url: "https://www.juronmodels.co.ke/",
     },
     {
-      title: "Business Logo",
-      description: "Design & Development",
-      imgUrl: projImg2,
+      title: "Venture Kenya",
+      description: "Next.js Platform & M-Pesa Integration",
+      imgUrl: ventureImg,
+      url: "https://venturekenya.co.ke/",
     },
     {
-      title: "Social media management",
-      description: "Design & Development",
-      imgUrl: projImg3,
+      title: "Jebri Safaris",
+      description: "Safari Booking & Tour Showcase Website",
+      imgUrl: jebriImg,
+      url: "https://www.jebrisafari.com/",
     },
     {
-      title: "Business website",
-      description: "Design & Development",
-      imgUrl: projImg1,
+      title: "Buva Nation Africa",
+      description: "Web Design & Full-Stack Development",
+      imgUrl: buvaImg,
+      url: "https://www.buvanationafrica.co.ke/",
     },
     {
-      title: "Business Logo",
-      description: "Design & Development",
-      imgUrl: projImg2,
-    },
-    {
-      title: "Social media management",
-      description: "Design & Development",
-      imgUrl: projImg3,
+      title: "David's 25th Milestone",
+      description: "Custom Interactive Event & Tribute Site",
+      imgUrl: davidImg,
+      url: "https://david-s-25th.vercel.app/",
     },
   ];
 
@@ -49,13 +51,13 @@ export const Projects = () => {
           <Col size={12}>
             <TrackVisibility>
               {({ isVisible }) =>
-              <div className={isVisible ? "animate__animated animate__fadeIn": ""}>
+              <div className={isVisible ? "animate__animated animate__fadeIn" : ""}>
                 <h2>Projects</h2>
-                <p>My mission is to help businesses grow by producing high-quality digital products at affordable rates. Whether you need a stunning website or a brand makeover, I deliver</p>
+                <p>My mission is to help businesses grow by producing high-quality digital products at affordable rates. Click any project below to explore the live website.</p>
                 <Tab.Container id="projects-tabs" defaultActiveKey="first">
                   <Nav variant="pills" className="nav-pills mb-5 justify-content-center align-items-center" id="pills-tab">
                     <Nav.Item>
-                      <Nav.Link eventKey="first">Tab 1</Nav.Link>
+                      <Nav.Link eventKey="first">Websites</Nav.Link>
                     </Nav.Item>
                     <Nav.Item>
                       <Nav.Link eventKey="second">Tab 2</Nav.Link>
@@ -66,20 +68,20 @@ export const Projects = () => {
                   </Nav>
                   <Tab.Content id="slideInUp" className={isVisible ? "animate__animated animate__slideInUp" : ""}>
                     <Tab.Pane eventKey="first">
-                      <Row>
+                      <Row className="justify-content-center">
                         {
                           projects.map((project, index) => {
                             return (
                               <ProjectCard
                                 key={index}
                                 {...project}
-                                />
+                              />
                             )
                           })
                         }
                       </Row>
                     </Tab.Pane>
-                    <Tab.Pane eventKey="section">
+                    <Tab.Pane eventKey="second">
                       <p>Focused on performance, accessibility, and clean code</p>
                     </Tab.Pane>
                     <Tab.Pane eventKey="third">
