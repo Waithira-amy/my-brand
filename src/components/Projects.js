@@ -1,5 +1,11 @@
 import { Container, Row, Col, Tab, Nav } from "react-bootstrap";
 import { ProjectCard } from "./ProjectCard";
+import juronImg from "../assets/img/juron.png";
+import mtaImg from "../assets/img/mta.png";
+import ventureImg from "../assets/img/venture.png";
+import jebriImg from "../assets/img/jebri.png";
+import buvaImg from "../assets/img/buva.png";
+import davidImg from "../assets/img/david.png";
 import colorSharp2 from "../assets/img/color-sharp2.png";
 import 'animate.css';
 import TrackVisibility from 'react-on-screen';
@@ -10,37 +16,37 @@ export const Projects = () => {
     {
       title: "Juron Models Academy",
       description: "Full-Stack Web Platform & M-Pesa Voting",
-      imgUrl: "https://s0.wp.com/mshots/v1/https%3A%2F%2Fwww.juronmodels.co.ke%2F?w=600",
+      imgUrl: juronImg,
       url: "https://www.juronmodels.co.ke/",
     },
     {
       title: "MTA Awards",
       description: "Awards Platform, Nominee Voting & Web Infrastructure",
-      imgUrl: "https://s0.wp.com/mshots/v1/https%3A%2F%2Fwww.mtaawards.co.ke%2F?w=600",
+      imgUrl: mtaImg,
       url: "https://www.mtaawards.co.ke/",
     },
     {
       title: "Venture Kenya",
       description: "Next.js Platform & M-Pesa Integration",
-      imgUrl: "https://s0.wp.com/mshots/v1/https%3A%2F%2Fventurekenya.co.ke%2F?w=600",
+      imgUrl: ventureImg,
       url: "https://venturekenya.co.ke/",
     },
     {
       title: "Jebri Safaris",
       description: "Safari Booking & Tour Showcase Website",
-      imgUrl: "https://s0.wp.com/mshots/v1/https%3A%2F%2Fwww.jebrisafari.com%2F?w=600",
+      imgUrl: jebriImg,
       url: "https://www.jebrisafari.com/",
     },
     {
       title: "Buva Nation Africa",
       description: "Web Design & Full-Stack Development",
-      imgUrl: "https://s0.wp.com/mshots/v1/https%3A%2F%2Fwww.buvanationafrica.co.ke%2F?w=600",
+      imgUrl: buvaImg,
       url: "https://www.buvanationafrica.co.ke/",
     },
     {
       title: "David's 25th Milestone",
       description: "Custom Interactive Event & Tribute Site",
-      imgUrl: "https://s0.wp.com/mshots/v1/https%3A%2F%2Fdavid-s-25th.vercel.app%2F?w=600",
+      imgUrl: davidImg,
       url: "https://david-s-25th.vercel.app/",
     },
   ];
