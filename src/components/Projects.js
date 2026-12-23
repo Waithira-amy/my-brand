@@ -6,6 +6,8 @@ import ventureImg from "../assets/img/venture.png";
 import jebriImg from "../assets/img/jebri.png";
 import buvaImg from "../assets/img/buva.png";
 import davidImg from "../assets/img/david.png";
+import msSkinImg from "../assets/img/ms-skin.png";
+import tatianaImg from "../assets/img/tatiana.png";
 import colorSharp2 from "../assets/img/color-sharp2.png";
 import 'animate.css';
 import TrackVisibility from 'react-on-screen';
@@ -17,37 +19,49 @@ export const Projects = () => {
       title: "Juron Models Academy",
       description: "Full-Stack Web Platform & M-Pesa Voting",
       imgUrl: juronImg,
-      url: "https://www.juronmodels.co.ke/",
+      url: "https://juron-models-academy.vercel.app/",
     },
     {
       title: "MTA Awards",
       description: "Awards Platform, Nominee Voting & Web Infrastructure",
       imgUrl: mtaImg,
-      url: "https://www.mtaawards.co.ke/",
+      url: "https://mta-awards.vercel.app/",
     },
     {
       title: "Venture Kenya",
       description: "Next.js Platform & M-Pesa Integration",
       imgUrl: ventureImg,
-      url: "https://venturekenya.co.ke/",
+      url: "https://venture-kenya-ft1a.vercel.app/",
     },
     {
       title: "Jebri Safaris",
       description: "Safari Booking & Tour Showcase Website",
       imgUrl: jebriImg,
-      url: "https://www.jebrisafari.com/",
+      url: "https://jebri-safari.vercel.app/",
     },
     {
       title: "Buva Nation Africa",
       description: "Web Design & Full-Stack Development",
       imgUrl: buvaImg,
-      url: "https://www.buvanationafrica.co.ke/",
+      url: "https://buva-nation.vercel.app/",
     },
     {
       title: "David's 25th Milestone",
       description: "Custom Interactive Event & Tribute Site",
       imgUrl: davidImg,
       url: "https://david-s-25th.vercel.app/",
+    },
+    {
+      title: "M's Skin (...jipende)",
+      description: "Next.js Skincare Brand Showcase & WhatsApp Storefront",
+      imgUrl: msSkinImg,
+      url: "https://m-s-skin.vercel.app/",
+    },
+    {
+      title: "Tatiana's Graduation",
+      description: "Interactive Class of 2026 Celebration Website",
+      imgUrl: tatianaImg,
+      url: "https://tatiana-graduation.vercel.app/",
     },
   ];
 
